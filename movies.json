@@ -1,0 +1,26 @@
+[
+	{
+		"id": "783335352",
+		"title": "God of War",
+		"director": {
+			"firstname": "Larry",
+			"lastname": "Holmes"
+		}
+	},
+	{
+		"id": "654950580",
+		"title": "Solo Leveling",
+		"director": {
+			"firstname": "Basit",
+			"lastname": "Nonsense"
+		}
+	},
+	{
+		"id": "408381916",
+		"title": "One Piece",
+		"director": {
+			"firstname": "Hamid",
+			"lastname": "Forest"
+		}
+	}
+]
